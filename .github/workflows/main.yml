@@ -37,7 +37,7 @@ jobs:
         with:
           repository: Goldfish64/xcode3-tools-ci
           tag: 'xcode3-packages'
-          token: ${{ secrets.XCODE3_CI }}
+          token: ${{ github.token }}
           fileName: '*.pkg'
           out-file-path: 'tools'
 
